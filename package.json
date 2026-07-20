@@ -1,0 +1,17 @@
+﻿{
+  "name": "enterprise-pms",
+  "private": true,
+  "version": "0.0.1",
+  "description": "企业级项目管理系统 - Monorepo",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.0",
+    "typescript": "^5.5.0"
+  }
+}
